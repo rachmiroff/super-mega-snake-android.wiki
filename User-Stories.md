@@ -1,4 +1,10 @@
-# User Stories for super-mega-snake for Android
+## Roles
+
+* Player
+
+## Players' User Stories
+
+### Single-player User Story
 
 As a player who likes the classical snake game, sometimes I would like to play it on my new Android phone (and not on my old Nokia phone). After installing the game from the Play Store, when I tap on the game icon in the launcher, the game's logo should appear to welcome me. Then, an intro sound should play, and the menu should pop up. The menu should contain all the game modes, including the single-player mode I would like to use first. The menu should also contain a button leading to the high scores screen.
 
