@@ -1,0 +1,1 @@
+* [Main Activity Flow](https://www.figma.com/file/ERQabe2zYXOw163h57siX3/Snake-Storyboards?node-id=3%3A360&t=lTxzN6lxyPoF5u8r-1)
